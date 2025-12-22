@@ -115,8 +115,11 @@ contact_note: >
 
 # For Google Analytics, see https://support.google.com/analytics/answer/10447272?hl=en&ref_topic=14088998&sjid=5129943941510317771-SA#zippy=%2Cgoogle-sites
 # and follow the instructions for Google Sites. You will need to create a Google Analytics property and copy the Google tag ID.
-google_analytics: G-8NB6T1Z4CX # your Google Analytics measurement ID (format: G-8NB6T1Z4CX)
+google_analytics: # your Google Analytics measurement ID (format: G-8NB6T1Z4CX)
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
+## Rybbit Analytics Configuration
+rybbit_instance_url: "https://rybbit.benetatospito.com:8443" # Optional, defaults in include
+rybbit_site_id: "71ba49cd8f87"
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag
 google_site_verification: # your google-site-verification ID (Google Search Console)
@@ -398,7 +401,7 @@ lazy_loading_images: true # enables lazy loading of images (recommended)
 # Optional Features
 # -----------------------------------------------------------------------------
 
-enable_google_analytics: true # enables google analytics
+enable_google_analytics: false # enables google analytics
 enable_cronitor_analytics: false # enables cronitor RUM analytics
 enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
